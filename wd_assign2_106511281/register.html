@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peninsula Food Finder | Register</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Peninsula Food Finder</h1>
+    <p>Create an account to receive recommendations and make reservations.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="recommend.html">Recommendations</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+        <li><a href="reservation.html">Reservations</a></li>
+        <li><a href="bill.html">Bill Calculator</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Create Your Account</h2>
+
+        <form id="registerForm">
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email">
+
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone">
+
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+
+            <br><br>
+
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="confirmPassword">
+
+            <br><br>
+
+            <fieldset>
+                <legend>Gender</legend>
+
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+            </fieldset>
+
+            <br>
+
+            <label for="dietary">Dietary Preference:</label>
+            <select id="dietary" name="dietary">
+                <option value="">Select an option</option>
+                <option value="none">None</option>
+                <option value="vegan">Vegan</option>
+                <option value="halal">Halal</option>
+                <option value="vegetarian">Vegetarian</option>
+            </select>
+
+            <br><br>
+
+            <label for="country">Country / Region:</label>
+            <select id="country" name="country">
+                <option value="">Select Country</option>
+                <option value="Australia">Australia</option>
+                <option value="New Zealand">New Zealand</option>
+                <option value="United States">United States</option>
+                <option value="United Kingdom">United Kingdom</option>
+            </select>
+
+            <br><br>
+
+            <div id="registerErrors"></div>
+
+            <input type="submit" value="Register">
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Peninsula Food Finder</p>
+</footer>
+
+</body>
+</html>

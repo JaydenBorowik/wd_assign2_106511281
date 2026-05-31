@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peninsula Food Finder | Recommendations</title>
+
+```
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+```
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+    <h1>Peninsula Food Finder</h1>
+    <p>Find the perfect restaurant for your next meal.</p>
+</header>
+
+<!-- Navigation -->
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="recommend.html" class="active">Recommendations</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="reservation.html">Reservations</a></li>
+        <li><a href="bill.html">Bill Calculator</a></li>
+    </ul>
+</nav>
+
+<!-- Main Content -->
+
+<main>
+
+```
+<!-- Recommendation Form -->
+<section>
+    <h2>Restaurant Recommendation Tool</h2>
+
+    <p>
+        Answer a few questions and we'll recommend a restaurant that suits your needs.
+    </p>
+
+    <form id="recommendForm">
+
+        <label for="diet">Dietary Preference:</label>
+        <select id="diet" name="diet" required>
+            <option value="">Select an option</option>
+            <option value="none">None</option>
+            <option value="vegan">Vegan</option>
+            <option value="halal">Halal</option>
+        </select>
+
+        <br><br>
+
+        <label for="budget">Budget Range:</label>
+        <select id="budget" name="budget" required>
+            <option value="">Select an option</option>
+            <option value="low">Under $25</option>
+            <option value="medium">$25 - $50</option>
+            <option value="high">$50+</option>
+        </select>
+
+        <br><br>
+
+        <label for="purpose">Dining Purpose:</label>
+        <select id="purpose" name="purpose" required>
+            <option value="">Select an option</option>
+            <option value="family">Family</option>
+            <option value="date">Date</option>
+            <option value="business">Business</option>
+        </select>
+
+        <br><br>
+
+        <button type="button" onclick="getRecommendation()">
+            Get Recommendation
+        </button>
+
+    </form>
+
+</section>
+
+<!-- Recommendation Result -->
+<section id="recommendationResult">
+
+    <h2>Your Recommendation</h2>
+
+    <p id="recommendationText">
+        Complete the form above to receive a recommendation.
+    </p>
+
+    <a id="reserveLink"
+       href="reservation.html"
+       style="display:none;">
+        Reserve This Restaurant
+    </a>
+
+</section>
+```
+
+</main>
+
+<!-- Sidebar -->
+
+<aside>
+    <h3>How Recommendations Work</h3>
+
+```
+<p>
+    Restaurants are recommended using your dietary preferences, budget, and dining purpose.
+</p>
+```
+
+</aside>
+
+<!-- Footer -->
+
+<footer>
+    <p>&copy; 2026 Peninsula Food Finder</p>
+</footer>
+
+</body>
+</html>

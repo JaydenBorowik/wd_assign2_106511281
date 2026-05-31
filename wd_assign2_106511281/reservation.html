@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peninsula Food Finder | Reservations</title>
+
+```
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+```
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+    <h1>Peninsula Food Finder</h1>
+    <p>Reserve your table at one of the Mornington Peninsula's best restaurants.</p>
+</header>
+
+<!-- Navigation -->
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="recommend.html">Recommendations</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="reservation.html" class="active">Reservations</a></li>
+        <li><a href="bill.html">Bill Calculator</a></li>
+    </ul>
+</nav>
+
+<!-- Main Content -->
+
+<main>
+
+```
+<section>
+
+    <h2>Restaurant Reservation Form</h2>
+
+    <p>
+        A reservation deposit is required to secure your booking. The amount changes depending on the restaurant selected.
+    </p>
+
+    <form id="reservationForm"
+          method="post"
+          action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php">
+
+        <label for="fullName">Full Name:</label>
+        <input type="text"
+               id="fullName"
+               name="fullName"
+               required>
+
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email"
+               id="email"
+               name="email"
+               required>
+
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="text"
+               id="phone"
+               name="phone"
+               required>
+
+        <br><br>
+
+        <label for="restaurant">Restaurant:</label>
+
+        <select id="restaurant"
+                name="restaurant"
+                onchange="updateDeposit()"
+                required>
+
+            <option value="">Select Restaurant</option>
+
+            <option value="Royal Hotel" data-deposit="20">
+                The Royal Hotel Mornington
+            </option>
+
+            <option value="DOC" data-deposit="15">
+                DOC Mornington
+            </option>
+
+            <option value="Assaggini" data-deposit="30">
+                Assaggini Wine Bar & Restaurant
+            </option>
+
+            <option value="Rocks" data-deposit="35">
+                The Rocks Mornington
+            </option>
+
+            <option value="Dava" data-deposit="20">
+                Dava Hotel
+            </option>
+
+            <option value="Cinars" data-deposit="10">
+                Cinar's Kebabs
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <label for="reservationDate">Reservation Date:</label>
+
+        <input type="date"
+               id="reservationDate"
+               name="reservationDate"
+               required>
+
+        <br><br>
+
+        <label for="reservationTime">Reservation Time:</label>
+
+        <input type="time"
+               id="reservationTime"
+               name="reservationTime"
+               required>
+
+        <br><br>
+
+        <label for="people">Number of People:</label>
+
+        <input type="number"
+               id="people"
+               name="people"
+               min="1"
+               required>
+
+        <br><br>
+
+        <label for="requests">Special Requests:</label>
+
+        <textarea id="requests"
+                  name="requests"
+                  rows="4"
+                  cols="40"></textarea>
+
+        <br><br>
+
+        <label for="deposit">Deposit Amount ($):</label>
+
+        <input type="text"
+               id="deposit"
+               name="deposit"
+               readonly>
+
+        <br><br>
+
+        <label for="paymentMethod">Deposit Method:</label>
+
+        <select id="paymentMethod"
+                name="paymentMethod"
+                onchange="togglePaymentFields()">
+
+            <option value="">Select Method</option>
+            <option value="voucher">Voucher</option>
+            <option value="online">Online Payment</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Voucher Section -->
+        <div id="voucherSection" style="display:none;">
+
+            <label for="voucherCode">Voucher Code:</label>
+
+            <input type="text"
+                   id="voucherCode"
+                   name="voucherCode"
+                   maxlength="12">
+
+        </div>
+
+        <!-- Credit Card Section -->
+        <div id="cardSection" style="display:none;">
+
+            <label for="cardNumber">Credit Card Number:</label>
+
+            <input type="text"
+                   id="cardNumber"
+                   name="cardNumber">
+
+        </div>
+
+        <br><br>
+
+        <label for="billingEmail">Billing Email:</label>
+
+        <input type="email"
+               id="billingEmail"
+               name="billingEmail"
+               required>
+
+        <br><br>
+
+        <input type="checkbox"
+               id="sameEmail"
+               onclick="copyEmail()">
+
+        <label for="sameEmail">
+            Same as Email Address
+        </label>
+
+        <br><br>
+
+        <!-- Validation Errors -->
+        <div id="reservationErrors"></div>
+
+        <input type="submit" value="Reserve Table">
+
+    </form>
+
+</section>
+```
+
+</main>
+
+<!-- Footer -->
+
+<footer>
+    <p>&copy; 2026 Peninsula Food Finder</p>
+</footer>
+
+</body>
+</html>

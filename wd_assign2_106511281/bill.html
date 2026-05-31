@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peninsula Food Finder | Bill Calculator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Peninsula Food Finder</h1>
+    <p>Estimate the cost of your dining experience.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="recommend.html">Recommendations</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="reservation.html">Reservations</a></li>
+        <li><a href="bill.html" class="active">Bill Calculator</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Estimated Bill Calculator</h2>
+
+        <p>
+            Select a restaurant and group size to estimate the total dining cost.
+        </p>
+
+        <form id="billForm">
+
+            <label for="billRestaurant">Restaurant:</label>
+            <select id="billRestaurant">
+                <option value="">Select Restaurant</option>
+                <option value="35">The Royal Hotel Mornington</option>
+                <option value="30">DOC Mornington</option>
+                <option value="55">Assaggini Wine Bar & Restaurant</option>
+                <option value="60">The Rocks Mornington</option>
+                <option value="30">Dava Hotel</option>
+                <option value="18">Cinar's Kebabs</option>
+            </select>
+
+            <br><br>
+
+            <label for="groupSize">Number of People:</label>
+            <input type="number"
+                   id="groupSize"
+                   min="1">
+
+            <br><br>
+
+            <button type="button" onclick="calculateBill()">
+                Calculate Estimate
+            </button>
+
+        </form>
+
+    </section>
+
+    <section>
+
+        <h2>Estimated Total</h2>
+
+        <p id="billResult">
+            Select a restaurant and enter the group size.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Peninsula Food Finder</p>
+</footer>
+
+</body>
+</html>
